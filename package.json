@@ -1,0 +1,39 @@
+{
+  "name": "festival-box-office",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "demo": "tsx scripts/demo.ts",
+    "db:setup": "tsx scripts/setup.ts",
+    "build": "tsc --noEmit && vite build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "dotenv": "16.4.7",
+    "express": "4.21.2",
+    "pg": "8.13.3",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.50.1",
+    "@types/express": "4.17.21",
+    "@types/node": "22.13.10",
+    "@types/pg": "8.11.11",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "axe-core": "4.10.3",
+    "prettier": "3.5.3",
+    "tsx": "4.19.3",
+    "typescript": "5.8.2",
+    "vite": "6.4.1",
+    "vitest": "3.0.9"
+  }
+}

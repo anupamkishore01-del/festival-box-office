@@ -1,0 +1,51 @@
+{
+  "requests": [
+    {
+      "visitor": "left",
+      "seats": [
+        "A3",
+        "A4"
+      ],
+      "status": 201,
+      "holdId": "86f9fe2f-bea5-435a-bead-909634fb560f"
+    },
+    {
+      "visitor": "right",
+      "seats": [
+        "A4",
+        "A5"
+      ],
+      "status": 409,
+      "response": {
+        "code": "unavailable",
+        "message": "Some seats are no longer available.",
+        "seatIds": [
+          "A4"
+        ]
+      }
+    }
+  ],
+  "foreignConfirmation": 404,
+  "firstConfirmation": "Committed in PostgreSQL; response dropped by Playwright",
+  "retryReceipt": {
+    "id": "779f980b-8ace-478c-9fb4-c8584a8d6a98",
+    "performanceId": "paper-monsoon",
+    "seatIds": [
+      "A3",
+      "A4"
+    ],
+    "totalPaise": 90000
+  },
+  "databaseBookingSeats": [
+    {
+      "performance_id": "paper-monsoon",
+      "seat_id": "A3",
+      "price_paise": 45000
+    },
+    {
+      "performance_id": "paper-monsoon",
+      "seat_id": "A4",
+      "price_paise": 45000
+    }
+  ]
+}
